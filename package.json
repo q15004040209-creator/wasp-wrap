@@ -1,0 +1,29 @@
+{
+  "name": "wasp-wrap",
+  "version": "1.0.0",
+  "description": "Wasp全栈Web框架封装 - React+Node.js快速构建全栈应用",
+  "main": "index.js",
+  "scripts": {
+    "dev": "wasp start",
+    "build": "wasp build",
+    "deploy": "wasp deploy"
+  },
+  "keywords": [
+    "wasp",
+    "fullstack",
+    "react",
+    "nodejs",
+    "prisma",
+    "typescript",
+    "web-framework"
+  ],
+  "author": "q15004040209-creator",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/q15004040209-creator/wasp-wrap"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
